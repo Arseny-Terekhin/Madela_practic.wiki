@@ -14,12 +14,12 @@
 Проанализировав предметную область была построена диаграмма вариантов использования и выявлен один актер.  
 ![image](https://user-images.githubusercontent.com/77574542/175821165-036a1e3c-2817-4eaf-ba7f-c4cded71cb69.png)
 ## Диаграмма классов
-
+![image](https://user-images.githubusercontent.com/77574542/175885673-45d7a6b1-d7e1-402a-9f7d-08a05208e0c1.png)
 ## Диаграмма компонентов
 
 ## Диаграмма последовательности
-
+![image](https://user-images.githubusercontent.com/77574542/175885417-0792870e-d821-4a3f-a005-afbf2b2ed845.png)
 ## ER-диаграмма структуры базы данных
-
+![image](https://user-images.githubusercontent.com/77574542/175885745-139e0293-562b-478b-85a5-80102d8fccb1.png)
 # Интеграции используемые в проекте
 
