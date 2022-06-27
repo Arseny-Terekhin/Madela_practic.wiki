@@ -22,4 +22,11 @@
 ## ER-диаграмма структуры базы данных
 ![image](https://user-images.githubusercontent.com/77574542/175885745-139e0293-562b-478b-85a5-80102d8fccb1.png)
 # Интеграции используемые в проекте
-
+в проекте был интегрирован Spring framework.   
+Из данного фреймворка были интегрированы следующие зависимости:  
+* spring-boot-starter-web;  
+* spring-boot-devtools;
+* spring-boot-starter-test;
+* spring-boot-starter-data-jpa;
+* spring-boot-maven-plugin.  
+По мимо этого была интегрирована база данных PostgreSQL.
