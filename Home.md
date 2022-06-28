@@ -33,12 +33,15 @@
 # Интеграции используемые в проекте
 в проекте был интегрирован Spring framework.   
 Из данного фреймворка были интегрированы следующие зависимости:  
+![image](https://user-images.githubusercontent.com/77574542/176243704-b2c3a97c-f610-4b08-afec-ca2d10b7f3f5.png)
+
 * spring-boot-starter-web;  
 * spring-boot-devtools;
 * spring-boot-starter-test;
 * spring-boot-starter-data-jpa;
 * spring-boot-maven-plugin.  
 По мимо этого была интегрирована база данных PostgreSQL.
+![image](https://user-images.githubusercontent.com/77574542/176243802-87feb452-ad24-474e-8225-a6e7e18263b1.png)
 
 ## Тест- кейс
 
@@ -48,3 +51,9 @@
 |2|Некоректный Get запрос| Проверка устойчивости к ошибкам модуля обработки Get запросов| Вывод сообщения об ошибке | Вывод сообщения об ошибке|
 |3|Коректный Post запрос| Проверка обработки  Post запросов| Список сущностей или сущность соответствующая запросу| Список сущностей или сущность соответствующая запросу|
 |4|Некоректный Post запрос| Проверка устойчивости к ошибкам модуля обработки Post запросов| Вывод сообщения об ошибке| Вывод сообщения об ошибке|
+# Скрины
+![image](https://user-images.githubusercontent.com/77574542/176244710-39ccb138-4da5-4540-b018-878659e32886.png)  
+![image](https://user-images.githubusercontent.com/77574542/176245150-90a15f9f-6086-4b86-ad3d-fcd8fc0d7a40.png)  
+![image](https://user-images.githubusercontent.com/77574542/176249388-91f50d18-ac3a-44aa-8f6d-05aa16489776.png)
+
+
